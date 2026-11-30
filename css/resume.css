@@ -44,7 +44,7 @@ a {
   font-weight: 700;
   font-size: 1.1rem;
   text-decoration: none;
-  color: ;
+  color: black;
 }
 
 .nav-list {
@@ -63,7 +63,7 @@ a {
 
 .nav-list a[aria-current="page"],
 .nav-list a:hover {
-  color: ;
+  color: azure;
 }
 
 /* Resume Layout */

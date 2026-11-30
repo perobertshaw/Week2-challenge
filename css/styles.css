@@ -1,17 +1,154 @@
+:root {
+  /* Surfaces */
+  --surface-header: rgba(15, 23, 42, 0.9);
+  --surface-card: rgba(30, 41, 59, 0.85);
+  --overlay-dark: rgba(15, 23, 42, 0.65);
+
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-on-accent: #0f172a;
+
+  /* Accents & Borders */
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --border-subtle: rgba(248, 250, 252, 0.16);
+}
+
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
+
+
+/* Header & Navigation */
+.site-header {
+  background: var(--surface-header);
+  margin: 0px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.5rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: var(--text-primary);
+  padding-left: 1rem;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  margin: 2px;
+  padding-right: 1rem;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.nav-list a[aria-current="page"],
+.nav-list a:hover {
+  color: var(--accent);
+}
+
+/* Home Page Content */
+
+h1, h2, h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  line-height: 1.6;
-  color: whitesmoke;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-primary);
   background-image: 
-    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    linear-gradient(var(--overlay-dark, var(--overlay-dark))),
     url(../assets/images/CSS_code_on_a_screen_\(Unsplash\).jpg);
+  background-position: center;
   background-size: cover;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(4px);
 }
 
+.container {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: 2rem 1.5rem 3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.cards-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+#summary {
+    max-width: 120ch;
+    margin-inline: auto;
+    background-color: var(--surface-card);
+    margin-bottom: 1.5rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+/* Project Cards */
+
+#ERP-card,
+#automation,
+#engineering {
+    flex: 1 1 260px;
+    justify-content: space-evenly;
+    padding: 1.5rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    background: var(--surface-card);
+}
+
+#skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+#column-1, 
+#column-2 {
+    flex: 1 1 280px;
+    font-size: 1rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 1.5rem 1.75rem;
+    background: var(--surface-card);
+    
+}
+
+#experience {
+  font-size: 1.125rem;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--surface-card);
+}
