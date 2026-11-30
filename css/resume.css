@@ -48,14 +48,14 @@ a {
 /* Header & Navigation */
 .site-header {
   background: var(--surface-card);
-  border-bottom: 1px solid;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .nav-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 1rem;
   padding-block: 1rem;
 }
@@ -97,7 +97,7 @@ a {
   gap: 1.5rem;
   padding: clamp(1.25rem, 3vw, 2rem);
   background: var(--surface-card);
-  border: 1px solid;
+  border: 1px solid var(--border-subtle);
   border-radius: 10px;
 }
 
@@ -162,7 +162,7 @@ h1 {
 
 .btn-primary {
   background: var(--accent);
-  color: #ffffff;
+  color: var(--text-on-accent);
 }
 
 .btn-primary:hover {

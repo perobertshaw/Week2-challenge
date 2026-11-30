@@ -21,8 +21,6 @@
   box-sizing: border-box;
 }
 
-
-
 /* Header & Navigation */
 .site-header {
   background: var(--surface-header);
