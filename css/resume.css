@@ -1,3 +1,20 @@
+:root {
+  /* Surfaces */
+  --surface-header: rgba(15, 23, 42, 0.9);
+  --surface-card: rgba(30, 41, 59, 0.85);
+  --overlay-dark: rgba(15, 23, 42, 0.65);
+
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-on-accent: #0f172a;
+
+  /* Accents & Borders */
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --border-subtle: rgba(248, 250, 252, 0.16);
+}
+
 *,
 *::before,
 *::after {
@@ -8,15 +25,18 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
-  color: whitesmoke;
+  color: var(--text-primary);
   background-image: 
     linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
     url(../assets/images/CSS_code_on_a_screen_\(Unsplash\).jpg);
+  background-position: center;
   background-size: cover;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(4px);
 }
 
 a {
-  color: ;
+  color: var(--accent);
   text-underline-offset: 3px;
 }
 
@@ -27,7 +47,7 @@ a {
 
 /* Header & Navigation */
 .site-header {
-  background: gray;
+  background: var(--surface-card);
   border-bottom: 1px solid;
 }
 
@@ -44,7 +64,7 @@ a {
   font-weight: 700;
   font-size: 1.1rem;
   text-decoration: none;
-  color: black;
+  color: var(--text-primary);
 }
 
 .nav-list {
@@ -57,13 +77,13 @@ a {
 
 .nav-list a {
   text-decoration: none;
-  color: ;
+  color: var(--accent);
   font-weight: 500;
 }
 
 .nav-list a[aria-current="page"],
 .nav-list a:hover {
-  color: azure;
+  color: var(--accent-hover);
 }
 
 /* Resume Layout */
@@ -76,7 +96,7 @@ a {
   flex-direction: column;
   gap: 1.5rem;
   padding: clamp(1.25rem, 3vw, 2rem);
-  background: darkgray;
+  background: var(--surface-card);
   border: 1px solid;
   border-radius: 10px;
 }
@@ -93,7 +113,7 @@ a {
   margin: 0 0 0.25rem;
   font-size: 0.875rem;
   font-weight: 600;
-  color: ;
+  color: var(--text-primary);
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
@@ -108,7 +128,7 @@ h1 {
   margin: 0.4rem 0 0.75rem;
   font-size: 1.1rem;
   font-weight: 500;
-  color: ;
+  color: var(--text-secondary);
 }
 
 .contact-inline {
@@ -141,19 +161,19 @@ h1 {
 }
 
 .btn-primary {
-  background: ;
+  background: var(--accent);
   color: #ffffff;
 }
 
 .btn-primary:hover {
-  background: ;
-  color: #ffffff;
+  background: var(--accent-hover);
+  color: var(--text-on-accent);
 }
 
 .btn-secondary {
-  background: ;
-  color: ;
-  border-color: ;
+  background: var(--accent);
+  color: var(--text-on-accent) ;
+  border-color: var(--border-subtle);
 }
 
 .resume-section {
@@ -205,7 +225,7 @@ h1 {
 .date-badge {
   font-size: 0.9rem;
   font-weight: 500;
-  color: ;
+  color: var(--text-primary);
 }
 
 .bullet-list,
@@ -233,7 +253,7 @@ h1 {
 }
 
 .card {
-  background: ;
+  background: var(--surface-card);
   border: 1px solid;
   border-radius: 10px;
   padding: 1.25rem;
@@ -258,8 +278,8 @@ h1 {
 /* Footer */
 .site-footer {
   margin-top: 3rem;
-  background: gray;
-  border-top: 1px solid whitesmoke;
+  background: var(--surface-header);
+  border-top: 1px solid var(--border-subtle);
   padding-block: 1.5rem;
 }
 
