@@ -40,6 +40,57 @@ body {
   background-repeat: no-repeat;
 }
 
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.container {
+  width: min(100% - 2rem, 960px);
+  margin-inline: auto;
+}
+
+/* Header & Navigation */
+.site-header {
+  background: var(--surface-card);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.nav-list a[aria-current="page"],
+.nav-list a:hover {
+  color: var(--accent-hover);
+}
+
 /* Hero Figure */
 figure {
   max-width: 1040px;
